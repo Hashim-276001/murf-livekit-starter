@@ -745,12 +745,6 @@
       "skillPath": "skills/cloud/spanner-basics/SKILL.md",
       "computedHash": "1f30c39e0cdcb8cfaca52646f7e8c453141e36282ea41d799769d4c1a5a998f2"
     },
-    "taste": {
-      "source": "senlindesign/taste-skill",
-      "sourceType": "github",
-      "skillPath": "SKILL.md",
-      "computedHash": "609c397d5834ad0aeb146bc27b3d3600536eb8dc6e92ede0bb5707de3a1d2600"
-    },
     "workload-manager-basics": {
       "source": "google/skills",
       "sourceType": "github",
